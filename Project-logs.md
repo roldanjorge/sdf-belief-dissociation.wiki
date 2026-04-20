@@ -23,12 +23,8 @@ These are the papers I will focus on for the initial literature review. The pref
 - 355_The Hawthorne Effect in Reasoning Models -- Evaluating and Steering Test Awareness
 
 ### Relevant repositories and other artifacts
-- [[microsoft/Test_Awareness_Steering: Code for the paper: Linear Control of Test Awareness Reveals Differential Compliance in Reasoning Models](https://github.com/microsoft/Test_Awareness_Steering)](https://github.com/microsoft/Test_Awareness_Steering)
-	- From paper: 355_The Hawthorne Effect in Reasoning Models -- Evaluating and Steering Test Awareness](https://github.com/roldanjorge/reproducing-eval-awareness/wiki/Project-logs/355_The%20Hawthorne%20Effect%20in%20Reasoning%20Models%20--%20Evaluating%20and%20Steering%20Test%20Awareness)]]
-- [[safety-research/false-facts](https://github.com/safety-research/false-facts)](https://github.com/safety-research/false-facts)
-	- From paper: [247_Modifying LLM Beliefs with Synthetic Document Finetuning](https://github.com/roldanjorge/reproducing-eval-awareness/wiki/Project-logs/247_Modifying%20LLM%20Beliefs%20with%20Synthetic%20Document%20Finetuning)]
--   [[tim-hua-01/steering-eval-awareness-public](https://github.com/tim-hua-01/steering-eval-awareness-public)](https://github.com/tim-hua-01/steering-eval-awareness-public)
-	- From paper: [[[243_Steering evaluation-aware language models to act like they are deployed](https://github.com/roldanjorge/reproducing-eval-awareness/wiki/Project-logs/243_Steering%20evaluation-aware%20language%20models%20to%20act%20like%20they%20are%20deployed)]]
+- [microsoft/Test_Awareness_Steering: Code for the paper: Linear Control of Test Awareness Reveals Differential Compliance in Reasoning Models](https://github.com/microsoft/Test_Awareness_Steering)
+- [tim-hua-01/steering-eval-awareness-public](https://github.com/tim-hua-01/steering-eval-awareness-public)
 
 ## y26-w17--2026-04-20
 
