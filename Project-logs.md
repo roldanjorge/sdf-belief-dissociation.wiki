@@ -5,7 +5,7 @@ Today I have officially started working on [BlueDot Impact's Technical AI Safety
 
 ### Primary themes for the project
 - My main topics of interests are: 1) model organism of misalignment,  2) evaluation awareness, 3) linear probes and steering vectors and 4) Synthetic document fine-tuning
-- I picked these topics because evaluation awareness appears to be a fundamental issue that frontier AI companies are facing when evaluating the alignment properties of the latest LLMs. The core issue is that we cannot trust the alignment results if models have some level of awareness of when they are being tested, since they pretend to be aligned with the developer's values during tests, and potentially misbehave during deployment time.
+- I picked these topics because evaluation awareness appears to be a fundamental issue that frontier AI companies are facing when evaluating the alignment properties of the latest LLMs. The core issue is that we cannot trust the alignment results if models have some level of awareness of when they are being tested, since the models could pretend to be aligned with the developer's values during testing, and potentially misbehave during deployment time.
 
 ### Papers for Literature review
 These are the papers I will focus on for the initial literature review. The prefix is an id from my personal collection of papers
