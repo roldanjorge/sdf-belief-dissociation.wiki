@@ -1,5 +1,7 @@
 # Project logs:
 
 ## 2026-04-19
-### Picked primary research interests
-- My main topics of interests are: model organism of misalignment:
+Today I have officially started working on BlueDot Impact's Technical AI Safety Project Sprint. 
+### Picked primary themes for the project
+- My main topics of interests are: 1) model organism of misalignment,  2) evaluation awareness, 3) Linear probes and steering vectors
+2)  
